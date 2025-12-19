@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESL Teaching Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <img src="logo.jpg" alt="ESL Learning Logo" class="logo">
+            </div>
+            <h1>ESL Learning Demo</h1>
+            <p class="subtitle">Learn English with intelligence</p>
+        </header>
+
+        <div id="level-selection" class="section">
+            <h2 id="selection-title">Select Your Level</h2>
+            <div class="level-buttons" id="level-buttons">
+                <!-- Levels loaded dynamically -->
+            </div>
+            <div id="exercise-type-selection" class="exercise-type-selection hidden">
+                <!-- <h3>Select Exercise Type</h3> -->
+                <div class="exercise-type-buttons" id="exercise-type-buttons">
+                    <!-- Exercise types loaded dynamically -->
+                </div>
+                <button id="back-to-levels-btn" class="back-btn">← Back to Levels</button>
+            </div>
+        </div>
+
+        <div id="exercise-section" class="section hidden">
+            <div class="exercise-card">
+                <button id="back-btn" class="back-btn">← Back to Levels</button>
+                <div class="prompt-box">
+                    <h3 id="prompt-title">Translate to English:</h3>
+                    <p class="prompt-text" id="prompt-text"></p>
+                    <p id="hint-text" class="hint-text hidden"></p>
+                </div>
+
+                <div class="input-section">
+                    <textarea 
+                        id="user-input" 
+                        placeholder="Type your answer here..."
+                        rows="3"
+                    ></textarea>
+                    <button id="submit-btn" class="submit-btn">Submit</button>
+                </div>
+
+                <div id="result-area" class="result-area hidden">
+                    <!-- Results shown here -->
+                </div>
+
+                <div id="mistake-selection" class="mistake-selection hidden">
+                    <!-- Mistake selection buttons shown here -->
+                </div>
+
+                <button id="next-btn" class="next-btn hidden">Next Example</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

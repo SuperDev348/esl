@@ -1,0 +1,18 @@
+{
+  "name": "esl-teaching-demo",
+  "version": "1.0.0",
+  "description": "Simple ESL teaching demo app",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js"
+  },
+  "keywords": ["esl", "demo", "teaching"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+

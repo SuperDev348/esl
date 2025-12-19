@@ -1,0 +1,230 @@
+{
+  "reorder": [
+    {
+      "name": "Basic Reorder",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "she to would what get here like time?",
+          "correct_answer": "What time would she like to get here?",
+          "mistake_patterns": [
+            {
+              "pattern": "What time she would like get here?",
+              "explanation": "Deux erreurs: (1) Dans 99 % des cas en anglais, une question nécessite une structure en sandwich : le mot interrogatif (A), puis le sujet ou l'objet qui effectue l'action (S), et enfin le verbe à l'action (V). Retenez bien ce principe « A-S-V : would she like ». (2) Lorsque vous devez associer deux formes verbales, insérez un « to » au milieu. « like 'to' get. : 'What time would she like to get here?'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "complete": [
+    {
+      "name": "Basic Complete",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "What would he ...... to do now?",
+          "correct_answer": "What would he like to do now?",
+          "mistake_patterns": [
+            {
+              "pattern": "What would he likes to do now?",
+              "explanation": "Une erreur: (1) Dans 99 % des cas en anglais, une question nécessite une structure en sandwich : le mot interrogatif (A), puis le sujet (S), et enfin le verbe (V). Retenez bien cette structure « A-S-V ». L'accord entre le sujet et le verbe se place toujours à gauche, sur le mot interrogatif (A), et non sur le verbe (V) : « would he like », jamais « would he 'likes' ». : 'What would he like to do now?'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intermediate reorder": [
+    {
+      "name": "Intermediate Reorder",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "to about into that weren't head they store?",
+          "correct_answer": "Weren't they about to head into that store?",
+          "mistake_patterns": [
+            {
+              "pattern": "They weren't about to head into that store?",
+              "explanation": "Une erreur: (1) Dans 99 % des cas en anglais, une question nécessite une structure en sandwich : le mot interrogatif (A), puis le sujet ou l'objet qui effectue l'action (S), et enfin le verbe ou construction à l'action (V). Retenez bien ce principe « A-S-V : weren't they about to».: 'Weren't they about to head into that store?'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "intermediate complete": [
+    {
+      "name": "Intermediate Complete",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "Where could we spend our holiday if we ...... more money?",
+          "correct_answer": "Where could we spend our holiday if we had more money?",
+          "mistake_patterns": [
+            {
+              "pattern": "Where could we spend our holiday if we have more money?",
+              "explanation": "Une erreur: (1) Lorsqu'on utilise « IF », il est important de respecter la « concordance des temps » ; c'est-à-dire que dans ce cas, « could » est littéralement une forme du passé, donc le verbe qui suit le « IF » doit également être au passé. Par conséquent, « have » devrait être « had » ici. Si vous souhaitez utiliser « have » après le « IF », ce qui, au présent, vous devez utiliser « can » et non « could » pour conserver la concordance des temps. « Where CAN we spend our holiday if we HAVE more money? » : 'Where could we spend our holiday if we had more money?'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "advanced reorder": [
+    {
+      "name": "Advanced Reorder",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "this to to to aren't you everyone used how do one explaining?",
+          "correct_answer": "Aren't you used to explaining to everyone how to do this one?",
+          "mistake_patterns": [
+            {
+              "pattern": "Aren't you explaining to everyone how used to do this one to?",
+              "explanation": "Deux erreurs: (1) Bien que « am/are/is » soit très courant avec un gérondif (« explaining »), il est également très fréquemment utilisé avec des constructions telles que « going to », « about to » ou « used to ». (2) « to » à la fin, signifiant « aussi », si tel était le cas ici, devrait avoir un double « o » comme « too ».: 'Aren't you used to explaining to everyone how to do this one?'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "advanced complete": [
+    {
+      "name": "Advanced Complete",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "I ..... you don't ..... me to help you .... do this now! Insérez « expect » et « hope » dans les espaces vides.",
+          "correct_answer": "I hope you don't expect me to help you do this now!",
+          "mistake_patterns": [
+            {
+              "pattern": "I expect you don't hope me to help you to do this now!",
+              "explanation": "Deux erreurs: (1) Les verbes « hope » et « expect » diffèrent par le degré de contrôle qu'ils impliquent. « HOPE » laisse l'agent ou l'action qui suit libre (avec un sujet et un temps verbal normaux), tandis que « EXPECT » rend l'agent ou l'action qui suit contrôlé(e) : une personne est toujours l'objet de « EXPECT » et le verbe qui suit est conjugué sans temps. Comme « YOU » n'indique pas s'il se place avant ou après le verbe, « ME » doit être associé à « EXPECT » dans cet exemple - « HOPE YOU » et « EXPECT ME » Dernière précision : le verbe « HELP » peut être suivi ou non de « to ». Deux autres verbes courants ne prennent pas de « to » après « aussi » (« let » et « make »), mais « HELP » peut s'entendre avec ou sans « to ». L'omission de « to » est peut-être plus familière.. » : 'I hope you don't expect me to help you do this now!'"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "name": "Basic",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "Il a mangé une part de pizza.",
+          "correct_answer": "He has had a slice of pizza.",
+          "mistake_patterns": [
+            {
+              "pattern": "he eated a slice of pizza",
+              "explanation": "Deux erreurs: (1) Le verbe ici « manger » est irrégulier, donc pas de -ed. Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant:'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie. (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » : Le verbe « avoir » est également irrégulier, donc pas de -ed. : 'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he eated a part of pizza",
+              "explanation": "Trois erreurs: (1) Le verbe ici « manger » est irrégulier, donc pas de -ed. Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant:'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie. (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » : Le verbe « avoir » est également irrégulier, donc pas de -ed. (3) 'Une partie de' On utilise ce terme pour désigner des pièces de machines, chaque pièce étant différente. Ici, nous faisons référence à une tranche. : 'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he eated one part of pizza",
+              "explanation": "Quatre erreurs: (1) Le verbe ici « manger » est irrégulier, donc pas de -ed. Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant:'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie. (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » : Le verbe « avoir » est également irrégulier, donc pas de -ed. (3) 'Une partie de' On utilise ce terme pour désigner des pièces de machines, chaque pièce étant différente. Ici, nous faisons référence à une tranche. (4) L'expression « une seule tranche » ne doit être utilisée que pour insister sur le fait qu'il s'agit d'une seule tranche et non de deux.'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he eats one part of pizza",
+              "explanation": "Quatre erreurs: (1) Attention au temps du verbe, il doit s'agir du passé et non du présent. Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant:'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie. (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » (3) 'Une partie de' On utilise ce terme pour désigner des pièces de machines, chaque pièce étant différente. Ici, nous faisons référence à une tranche. (4) L'expression « une seule tranche » ne doit être utilisée que pour insister sur le fait qu'il s'agit d'une seule tranche et non de deux.'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he eats one slice of pizza",
+              "explanation": "Trois erreurs: (1) Attention au temps du verbe, il doit s'agir du passé et non du présent. Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant: 'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie. (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » (3) L'expression « une seule tranche » ne doit être utilisée que pour insister sur le fait qu'il s'agit d'une seule tranche et non de deux. 'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he eats a part of pizza",
+              "explanation": "Trois erreurs: (1) Attention au temps du verbe, il doit s'agir du passé et non du présent. (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » (3) 'Une partie de' On utilise ce terme pour désigner des pièces de machines, chaque pièce étant différente. Ici, nous faisons référence à une tranche. :'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he eat a part of pizza",
+              "explanation": "Trois erreurs: (1) Attention au temps du verbe, il doit s'agir du passé et non du présent. De plus, au présent, « il » prend un « s ». (He eats). Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant: 'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie : (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » (3) 'Une partie de' On utilise ce terme pour désigner des pièces de machines, chaque pièce étant différente. Ici, nous faisons référence à une tranche. :'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he ate a part of pizza",
+              "explanation": "Trois erreurs: (1) Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant:'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie : (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » (3) 'Une partie de' On utilise ce terme pour désigner des pièces de machines, chaque pièce étant différente. Ici, nous faisons référence à une tranche. :'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he ate a slice of pizza",
+              "explanation": "Deux erreurs: (1) Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant:'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie : (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » :'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "he ate one slice of pizza",
+              "explanation": "Trois erreurs: (1) Lorsqu'aucune heure précise n'est indiquée, utilisez le format suivant:'have/has + V3'. Soyez prudent avec les événements d'« aujourd'hui » car même si l'heure est indiquée, l'action ne peut pas être définitivement « terminée » car la journée n'est pas encore finie : (2) De plus, « manger de la nourriture », c'est assez explicite, ainsi, dans le langage courant (le plus fréquent), on ne mettrait pas l'accent sur « manger » et « nourriture », mais plutôt sur « avoir » et « nourriture » : (3) L'expression « une seule tranche » ne doit être utilisée que pour insister sur le fait qu'il s'agit d'une seule tranche et non de deux. 'He has had a slice of pizza.'"
+            },
+            {
+              "pattern": "fuck",
+              "explanation": "Veuillez ne pas utiliser de grossièretés ; il s'agit d'un outil pédagogique valable. Réessayez."
+            },
+            {
+              "pattern": "merda",
+              "explanation": "Veuillez ne pas utiliser de grossièretés ; il s'agit d'un outil pédagogique valable. Réessayez."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Intermediate",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "Comment préférez-vous payer?",
+          "correct_answer": "How would you prefer to pay?",
+          "mistake_patterns": [
+            {
+              "pattern": "How do you prefer to pay",
+              "explanation": "Une erreur. (1) Il convient d'utiliser « would » lorsqu'il s'agit d'une préférence ponctuelle. : 'How would you prefer to pay?'"
+            },
+            {
+              "pattern": "How you prefer pay",
+              "explanation": "Deux erreurs. (1) Pour poser une question, il vous faut la question de concept clé – dans ce cas, pour une préférence binaire (tout ou rien), il vous faut « would ». (2) Lorsque vous devez associer deux formes verbales, insérez un « to » au milieu. « prefer 'to' play »: 'How would you prefer to pay?'"
+            },
+            {
+              "pattern": "How prefer you pay",
+              "explanation": "Trois erreurs. (1) Pour poser une question, il vous faut la question de concept clé – dans ce cas, pour une préférence binaire (tout ou rien), il vous faut « would ». (2) Dans 99 % des cas en anglais, une question nécessite une structure en sandwich : le mot interrogatif (A), puis le sujet ou l'objet qui effectue l'action (S), et enfin le verbe à l'action (V). Retenez bien ce principe « A-S-V : would you prefer ». (3) Lorsque vous devez associer deux formes verbales, insérez un « to » au milieu. « prefer 'to' play »: 'How would you prefer to pay?'"
+            },
+            {
+              "pattern": "How do you like to pay",
+              "explanation": "Deux erreurs. (1) Pour poser une question, il vous faut la question de concept clé – dans ce cas, pour une préférence binaire (tout ou rien), il vous faut « would ». (2) Le verbe « like » n'est pas tout à fait synonyme de « prefer », même si beaucoup de gens les confondent. Dans ce contexte, il est préférable et plus recherché d'utiliser « prefer ».'How would you prefer to pay?'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Advanced",
+      "active": true,
+      "examples": [
+        {
+          "prompt": "Je pense que tu ne devrais pas lui demander de faire ça.",
+          "hint": "Attention au contexte et à la logique",
+          "correct_answer": "I don't think you should ask him to do this.",
+          "mistake_patterns": [
+            {
+              "pattern": "i think you shouldn't ask him to do this",
+              "explanation": "Une erreur. (1) En anglais, la logique veut qu'il y ait toujours un contexte. Lorsqu'on exprime une opinion (« je pense »), le contexte existe déjà ; il est donc correct de dire « je pense » ou « je ne pense pas » que « x est y ». Il est incorrect d'affirmer que l'on pense que quelque chose n'est PAS y, car cela revient à dire :\n\nPensez-vous que c'est un canard ?\n\nJe pense que ce n'est pas un chien.\n\nVous ne répondez pas au contexte tel qu'il a été présenté. Par conséquent, évitez « je pense… ne devrait pas » et placez la négation au début : « Je ne pense PAS… devrait. »: 'I don't think you should ask him to do this.'"
+            },
+            {
+              "pattern": "i think you should not ask him to do this",
+              "explanation": "Deux erreurs. (1) En anglais, la logique veut qu'il y ait toujours un contexte. Lorsqu'on exprime une opinion (« je pense »), le contexte existe déjà ; il est donc correct de dire « je pense » ou « je ne pense pas » que « x est y ». Il est incorrect d'affirmer que l'on pense que quelque chose n'est PAS y, car cela revient à dire :\n\nPensez-vous que c'est un canard ?\n\nJe pense que ce n'est pas un chien.\n\nVous ne répondez pas au contexte tel qu'il a été présenté. Par conséquent, évitez « je pense… ne devrait pas » et placez la négation au début : « Je ne pense PAS… devrait. »: 'I don't think you should...' (2) « Not on its alone » s'emploie avec insistance : « should not » est plus fort que « shouldn't ». Dans ce cas, la négation doit être placée à gauche, conformément au contexte, mais n'oubliez jamais que « do not » est plus emphatique que le simple « don't ». : 'I don't think you should ask him to do this.'"
+            },
+            {
+              "pattern": "I think you shouldn't ask that he does this",
+              "explanation": "Trois erreurs (1) En anglais, la logique veut qu'il y ait toujours un contexte. Lorsqu'on exprime une opinion (« je pense »), le contexte existe déjà ; il est donc correct de dire « je pense » ou « je ne pense pas » que « x est y ». Il est incorrect d'affirmer que l'on pense que quelque chose n'est PAS y, car cela revient à dire :\n\nPensez-vous que c'est un canard ?\n\nJe pense que ce n'est pas un chien.\n\nVous ne répondez pas au contexte tel qu'il a été présenté. Par conséquent, évitez « je pense… ne devrait pas » et placez la négation au début : « Je ne pense PAS… devrait. »: 'I don't think you should...' (2) Le verbe « ask » sous-entend un concept peu connu en logique anglaise : le degré de contrôle. Lorsque vous demandez à quelqu'un de faire quelque chose, vous exercez un certain contrôle sur lui. L'anglais le manifeste en faisant de la personne et de l'objet de votre contrôle, ainsi que de l'action elle-même, l'objet de ce contrôle – d'où l'emploi de la forme oblique « HIM » et non « he », qui aurait une certaine liberté – et du verbe « TO DO » pour indiquer l'absence de conjugaison ; l'action dépend de votre demande. En indiquant ce degré de contrôle, en utilisant « HIM TO DO » et non le libre « HE DOES », le marqueur « THAT » devient superflu.: 'ask him to do' :'I don't think you should ask him to do this.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Expert",
+      "active": false,
+      "examples": []
+    }
+  ]
+}
